@@ -2,7 +2,7 @@
 
 <h2 align="center"> 👨‍💻 Qui suis-je ?</h2>
 <p align="center">
-  <samp>A la suite de mes études d’ingénieur généraliste à l’ENIB ponctué de stages enrichissant chez Befoil et FTOC-Komilfo, je souhaite concrétiser ce projet professionnel mûrit au fil de ces années d’études. Dynamique, motivé et investi, j’ai pu mener plusieurs projets par le biais de mes stages et de ma formation, qui m’ont permis d’acquérir des compétences diverses et une volonté d’apprendre en permanence. Je cherche désormais à mettre ces savoir-faire et savoir-être au profit d’une entreprise correspondants à mes valeurs.
+  <samp>Data Engineer avec plus de 3 ans d’expérience en environnement **Big Data**, je conçois, industrialise et maintiens des **pipelines de données batch et temps réel**, de la collecte multi-sources jusqu’aux entrepôts et datamarts. Attaché à la **qualité** et à la **fiabilité de la donnée** (contrôles, gestion des rejets, supervision des flux), j’accompagne aussi les équipes métier dans l’expression de leurs besoins et la prise en main des outils. Basé à **Brest** 🌊.
   </samp>
   <br> <br>
 </p>
